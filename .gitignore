@@ -1,0 +1,33 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# VM-related (never commit actual VM files - huge and may contain sensitive lab data)
+*.vmdk
+*.vmx
+*.vmxf
+*.nvram
+*.vmsd
+*.vmem
+*.log
+
+# Credentials / secrets - never commit real lab passwords
+*credentials*
+*.pem
+*.key
+secrets.txt
+passwords.txt
+
+# Wordlists (too large for git, reference by path instead)
+*.txt.gz
+rockyou.txt
+
+# Temp files
+*.tmp
+/tmp/
